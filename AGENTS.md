@@ -2,9 +2,9 @@
 
 Currency and MoneyAmount value objects for the `mgamadeus/ddd` framework.
 
-**Package:** `mgamadeus/ddd-common-money` (v1.0.0)
+**Package:** `mgamadeus/ddd-common-money`
 **Namespace:** `DDD\`
-**Depends on:** `mgamadeus/ddd` (^2.10)
+**Depends on:** `mgamadeus/ddd` (^3.40 or ^4.0); reads no env variable and no setting
 
 > **This module follows all DDD Core conventions.** For base patterns, see the skills in `vendor/mgamadeus/ddd`.
 

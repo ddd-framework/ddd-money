@@ -112,4 +112,4 @@ base factory's return (deliberate override point).
 ## Used By
 
 - `ddd-ai` module: `AILanguageModelSetting` stores token costs as MoneyAmount
-- `ddd-common-translations`: `AppTranslationsResult` stores estimated AI costs
+- `ddd-common-translations`: the result of an app translation run (AppTranslationsResult, in that package) stores estimated AI costs
